@@ -13,7 +13,7 @@ I'm <a href="https://thatdevopsengineer.com/" target="_blank"><b>Daoud-Hussain <
 - 👯 Open to collaborating on **cloud projects**, **automation**, **community work** and **open-source contributions**.
 - 💬 Ask me about **python**, **cloud architecture**, **networking**, **DevOps**, **infrastructure automation**, and **system design**.
 - ⚡ **Fun fact**: I love discussing about **cricket** and creating complex **system Designs** ensuring **zero-downtime**.
-- 📄 Want to **automate your SDLC** and design a **scalable system**? Dowload my <a href="https://thatdevopsengineer.com/Daoud's%20DevOps%20Resume.pdf" target="_blank"><b>Resume</b></a> here.
+- 📄 Want to **automate your SDLC** and design a **scalable system**? Dowload my <a href="https://www.thatdevopsengineer.com/Daoud's%20DevOps%20Resume.pdf" target="_blank"><b>Resume</b></a> here.
 
 </div>
 
