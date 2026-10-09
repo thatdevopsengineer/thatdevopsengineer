@@ -6,7 +6,7 @@
 <div align="left" >
 <img align="right"  height="270" width="280" src="Images/coding-boy.gif" > <br>
 
-I'm <a href="https://thatdevopsengineer.com/" target="_blank"><b>Daoud-Hussain </b></a>. A **DevOps Engineer** at <a href="https://www.linkedin.com/company/telenormicrofinancebanklimited/" target="_blank"><b>Easypaisa Digital Bank</b></a> with **2.5+ years** of experience in **cloud infrastructure**, **automation**, and **scalable** deployments. I enjoy solving real-world problems by ensuring applications are **reliable**, **cost-efficient**, and **production-ready** across multiple environments (dev, staging, prod).
+I'm <a href="https://thatdevopsengineer.com/" target="_blank"><b>Daoud-Hussain </b></a>. A **DevOps Engineer** at <a href="https://www.linkedin.com/company/telenormicrofinancebanklimited/" target="_blank"><b>Easypaisa Digital Bank</b></a> with **3+ years** of experience in **cloud infrastructure**, **automation**, and **scalable** deployments. I enjoy solving real-world problems by ensuring applications are **reliable**, **cost-efficient**, and **production-ready** across multiple environments (dev, staging, prod).
 
 - 🔭 Currently working on **On-premises kubernetes** deployments, **ArgoCD (GitOps)**, and **infrastructure** management.
 - 🌱 Always passionate about **cloud-native technologies**, **infrastructure as code**, **networking** and **container orchestration**.
@@ -45,7 +45,7 @@ I'm <a href="https://thatdevopsengineer.com/" target="_blank"><b>Daoud-Hussain <
   <p align="left">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" title="aws" width="35"/> 
 <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" title="azure" width="35" />  
-<img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" title="gcp" width="35"/>  
+<!-- <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" title="gcp" width="35"/>   -->
 <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/docker/docker.png" alt="docker" title="docker" width="35"/> 
 <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" title="kubernetes" width="35"/>  
 <img src="https://www.vectorlogo.zone/logos/argoprojio/argoprojio-icon.svg" alt="argocd" title="argocd" width="35"/>  
@@ -55,6 +55,7 @@ I'm <a href="https://thatdevopsengineer.com/" target="_blank"><b>Daoud-Hussain <
 <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" title="jenkins" width="35"/>  
 <img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" alt="terraform" title="terraform" width="35"/>  
 <img src="https://www.vectorlogo.zone/logos/ansible/ansible-icon.svg" alt="ansible" title="ansible" width="35"/>  
+<img src="https://www.vectorlogo.zone/logos/vaultproject/vaultproject-icon.svg" alt="vault" title="vault" width="35"/>
 <img src="https://www.vectorlogo.zone/logos/linux/linux-icon.svg" alt="linux" title="linux" width="35"/>  
 <img src="https://www.vectorlogo.zone/logos/python/python-icon.svg" alt="python" title="python" width="35"/>  
 <img src="https://www.vectorlogo.zone/logos/nginx/nginx-icon.svg" alt="nginx" title="nginx" width="35"/>  
@@ -96,10 +97,10 @@ I'm <a href="https://thatdevopsengineer.com/" target="_blank"><b>Daoud-Hussain <
 
 <!-- Certifications -->
 
-- [AWS Cloud Practitioner](https://drive.google.com/file/d/17zGyPucuvXKp20daomoBKQctIAKQXjyj/view)
-- [Advanced Testing Practices Using AWS DevOps Tools](https://drive.google.com/file/d/15kU_TZbLn5QtW3PWvERmr4lWuuUEb2fU/view)
-- [Getting-Started-with-DevOps-Using-AWS](https://drive.google.com/file/d/1T5Jf2_VLu1YlvIyiC7jdalP04v2WnxPs/view)
-- [IEEE Best Programmer of the month (Python)](https://drive.google.com/file/d/1Wv2Yf75C7GCJmbAprGYp_CdtGbsrc7ZJ/view?usp=sharing)
+- **AWS Certified Cloud Practitioner - Foundational**
+- **AWS Certified Solutions Architect – Associate**
+- **AWS Certified DevOps Engineer – Professional**
+- **Certified Kubernetes Administrator**
 
 #
 
