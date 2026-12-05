@@ -1,7 +1,6 @@
+
+<img alt="hero-svg" src="https://github.com/user-attachments/assets/14232ff3-6bc9-438a-9c0f-dc955a40bd33" />
 <!--About myself!-->
-<div align="center" >  
-  <h1> 👋 Hello World! </h1>
-</div>
 
 <div align="left" >
 <img align="right"  height="270" width="280" src="Images/coding-boy.gif" > <br>
