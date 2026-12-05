@@ -1,5 +1,6 @@
 
-<img alt="hero-svg" src="https://github.com/user-attachments/assets/14232ff3-6bc9-438a-9c0f-dc955a40bd33" />
+<img alt="hero-section-svg" src="https://github.com/user-attachments/assets/10e525e0-600c-4a9e-bfe6-3e8ebf956049" />
+
 <!--About myself!-->
 
 <div align="left" >
@@ -39,38 +40,13 @@ I'm <a href="https://thatdevopsengineer.com/" target="_blank"><b>Daoud-Hussain <
 
 <div align="left">
   <!--Used Languages and tools!-->
-<h3> <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 20px> Tools and Languages </h3>
+<h3><img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="20px"> Tools and Languages</h3>
 
-  <p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" title="aws" width="35"/> 
-<img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" title="azure" width="35" />  
-<!-- <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" title="gcp" width="35"/>   -->
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/docker/docker.png" alt="docker" title="docker" width="35"/> 
-<img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" title="kubernetes" width="35"/>  
-<img src="https://www.vectorlogo.zone/logos/argoprojio/argoprojio-icon.svg" alt="argocd" title="argocd" width="35"/>  
-<img src="https://www.vectorlogo.zone/logos/helmsh/helmsh-icon.svg" alt="helm" title="helm" width="35" />  
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" title="git" width="35"/>  
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" alt="gitlab" title="gitlab" width="35"/>  
-<img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" title="jenkins" width="35"/>  
-<img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" alt="terraform" title="terraform" width="35"/>  
-<img src="https://www.vectorlogo.zone/logos/ansible/ansible-icon.svg" alt="ansible" title="ansible" width="35"/>  
-<img src="https://www.vectorlogo.zone/logos/vaultproject/vaultproject-icon.svg" alt="vault" title="vault" width="35"/>
-<img src="https://www.vectorlogo.zone/logos/linux/linux-icon.svg" alt="linux" title="linux" width="35"/>  
-<img src="https://www.vectorlogo.zone/logos/python/python-icon.svg" alt="python" title="python" width="35"/>  
-<img src="https://www.vectorlogo.zone/logos/nginx/nginx-icon.svg" alt="nginx" title="nginx" width="35"/>  
-<img src="https://www.vectorlogo.zone/logos/apache/apache-icon.svg" alt="apache" title="apache" width="35"/>  
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" title="postgresql" width="35"/>  
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" title="mongodb" width="35"/>  
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" title="redis" width="35"/>
-<img src="https://www.vectorlogo.zone/logos/prometheusio/prometheusio-icon.svg" alt="promethues" title="promethues" width="35"/>
-<img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" title="grafana" width="35"/>
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,git,gitlab,jenkins,terraform,ansible,linux,py,nginx,postgres,mongodb,redis,prometheus,grafana&perline=17" />
+  </a>
 </p>
-
-<div align="left">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Open+Sans&color=0969da&width=500&lines=These+are+the+tools+that+I+am+working+with..">
-
-</div>
 
 #
 
