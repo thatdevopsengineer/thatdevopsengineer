@@ -1,5 +1,4 @@
-
-<img alt="hero-section-svg" src="https://github.com/user-attachments/assets/6b30715a-d073-4165-b1c6-767ac08916d7" />
+<img alt="hero-section-svg" src="https://github.com/user-attachments/assets/e6e972ce-27ef-470d-aef0-92f40315ed78" />
 
 <!--About myself!-->
 
